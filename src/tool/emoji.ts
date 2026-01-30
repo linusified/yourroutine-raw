@@ -1,0 +1,1 @@
+export const emojiValidator = /^\p{Extended_Pictographic}+$/u
